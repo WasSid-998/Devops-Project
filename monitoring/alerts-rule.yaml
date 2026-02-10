@@ -1,0 +1,6 @@
+groups:
+- name: pod-alerts
+  rules:
+  - alert: PodCrashLoop
+    expr: kube_pod_container_status_restarts_total > 0
+    for: 1m

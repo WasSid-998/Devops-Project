@@ -27,3 +27,14 @@ variable "private_subnet_2" {
   description = "Private Subnet 2"
   type = string
 }
+
+variable "website_bucket_name" {
+  description = "website"
+  type = string
+}
+
+variable "endpoint" {
+  description = "email"
+  type = string
+  
+}
